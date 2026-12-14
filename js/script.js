@@ -6,7 +6,7 @@ const observer = new IntersectionObserver(entries => {
 }, { threshold: 0.6 });
 
 // Load the JSON file
-fetch("C:/Users/giuse/Desktop/palermo-heritage/giuppesecosta.github.io/data/monuments.json")
+fetch("C:\Users\giuse\Desktop\palermo-heritage\giuppesecosta.github.io\data\monuments.json")
     .then(response => response.text())
     .then(jsonText => {
         // Convert the text into a JavaScript array
