@@ -6,7 +6,7 @@ const observer = new IntersectionObserver(entries => {
 }, { threshold: 0.6 });
 
 // Load the JSON file
-fetch("/data/monuments.json")
+fetch("/data/monuments.json"x\)
     .then(response => response.text())
     .then(jsonText => {
         // Convert the text into a JavaScript array
